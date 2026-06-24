@@ -49,8 +49,8 @@ export function MobileNav() {
                     >
                         <div
                             className={cn(
-                                "data-[slot=open]:zoom-in-97 ease-out data-[slot=open]:animate-in",
-                                "border-white/5 border-b bg-primary"
+                                "data-[slot=open]:zoom-in-97 ease-out data-[slot=open]:animate-zoom-in-97 data-[slot=closed]:zoom-out-90 data-[slot=closed]:animate-zoom-out-90  overflow-y-auto transition-all",
+                                "border-white/5 border-b bg-brand"
                             )}
                             data-slot={open ? "open" : "closed"}
                         >

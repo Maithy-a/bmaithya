@@ -11,7 +11,7 @@ interface HeroSocialsProps {
 
 export default function HeroSocials({ socials }: HeroSocialsProps) {
     return (
-        <article className="flex flex-row flex-wrap md:flex-col-reverse items-center justify-center gap-x-3 gap-y-2 md:gap-6 text-[13px] tracking-widest text-gray-400 uppercase">
+        <article className="flex flex-row flex-wrap md:flex-col-reverse items-center justify-center gap-x-3 gap-y-2 md:gap-6 text-[13px] tracking-widest text-gray-400 uppercase md:text-[15px] md:tracking-wider">
             {socials?.map((social, index) => (
                 <div key={index} className="flex items-center gap-x-3">
                     <Link

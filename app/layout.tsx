@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import Navigation from "@/components/Navigation";
+import localFont from "next/font/local";
 
 const geistHeading = Geist({ subsets: ['latin'], variable: '--font-heading' });
 
@@ -18,9 +19,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const bricolageSans = localFont({
+  src: "../public/fonts/BricolageGrotesque-Variable.ttf",
+  variable: "--font-bricolage",
+});
+
 export const metadata: Metadata = {
   title: "Bonface Maithya",
   description: "Bonface Maithya is a software engineer and web developer specializing in building modern web applications. Explore his portfolio, projects, and blog to learn more about his work and expertise.",
+  keywords: ["Software Engineer", "Web Developer", "Fullstack Engineer", "Tech Enthusiast"],
+  authors: [{ name: "Bonface Maithya" }],
 };
 
 export default function RootLayout({
@@ -32,7 +40,9 @@ export default function RootLayout({
     <html
       lang="en"
       className={cn(
-        "h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable, geistHeading.variable)}
+        "h-full scrollbar-small font-sans antialiased",
+        geistSans.variable, geistMono.variable, inter.variable, geistHeading.variable, bricolageSans.variable,
+      )}
     >
       <body className="min-h-full flex flex-col">
         <Navigation />
@@ -41,3 +51,4 @@ export default function RootLayout({
     </html>
   );
 }
+
