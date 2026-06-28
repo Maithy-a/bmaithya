@@ -29,7 +29,7 @@ export default function Hero({
             </article>
 
             <div className="mt-8 w-full md:w-auto md:absolute md:right-12 md:bottom-24 md:mt-0 z-10">
-                <HeroSocials socials={socalItems} />
+                <HeroSocials socials={socalItems}/>
             </div>
         </section>
     );

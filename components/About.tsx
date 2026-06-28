@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Download } from "lucide-react";
 
 interface AboutProps {
-    label: string;
+    title: string;
     heading?: string;
     article: string;
     imageUrl: string;
@@ -14,11 +14,10 @@ interface AboutProps {
 }
 
 
-export default function About({ label, heading, article, imageUrl, imageAlt, buttonLabel, buttonUrl }: AboutProps) {
+export default function About({ title, heading, article, imageUrl, imageAlt, buttonLabel, buttonUrl }: AboutProps) {
     return (
         <section id="about" className="min-h-screen container-main flex items-center">
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-center w-full">
-
+            <div className="container-inner">
                 <div className="md:col-span-5 flex justify-center">
                     <div className="relative group w-full aspect-square md:max-w-none md:aspect-4/5 overflow-hidden ">
                         <Image
@@ -35,23 +34,21 @@ export default function About({ label, heading, article, imageUrl, imageAlt, but
 
                 <div className="md:col-span-7 space-y-6">
                     <div className="space-y-2">
-                        <h2 className="text-pretitle with-line">{label}</h2>
+                        <h2 className="text-pretitle with-line">{title}</h2>
                         <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
                             {heading}
                         </h3>
                     </div>
 
-                    <div className="space-y-4 font-mono tracking-wider text-gray-400 text-base md:text-lg leading-relaxed">
-                        <p>
-                            {article}
-                        </p>
-                    </div>
+                    <p className="space-y-4 font-mono tracking-wider text-white text-base md:text-lg leading-relaxed word-break">
+                        {article}
+                    </p>
 
                     <div className="pt-4">
                         <Link
                             href={buttonUrl}
                             download="Bonface_Maithya_CV.pdf"
-                            className="inline-flex items-center gap-4 justify-center px-9 py-4 rounded-none font-mono text-sm uppercase tracking-wider text-brand font-semibold bg-brand-accent hover:bg-brand-accent/90 transition-all duration-200 transform hover:-translate-y-0.5 shadow-md hover:shadow-brand-accent/10"
+                            className="inline-flex items-center w-full gap-4 justify-center px-9 py-4 rounded-none font-mono text-sm uppercase tracking-wider text-brand font-semibold bg-white hover:bg-gray-300 transition-all duration-300 transform hover:-translate-y-px"
                         >
                             <Download size={20} />
                             {buttonLabel}

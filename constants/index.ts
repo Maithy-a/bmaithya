@@ -23,3 +23,142 @@ export const socalItems = [
         href: "https://x.com/maithy_a",
     },
 ]
+
+export const heroContent = {
+    name: "Bonface Maithya",
+    role: "Fullstack Engineer",
+    description: "Hi! I'm Bonface, a fullstack software engineer specializing in modern Web Development with a growing focus on Crafting seamless interfaces and intuitive user experiences that not only look beautiful but also feel effortless to navigate,  blending creativity and technical precision at the intersection of design and code"
+}
+
+export const aboutContent = {
+    title: "About Me",
+    article: "I bridge the gap between design and development. Building interfaces that are not only beautiful, but also accessible, scalable and functional. While many designers avoid code and developers avoid design, I embrace both. I design with code and code with design in mind — crafting cohesive, high-performing digital products. ARIA compliance? Performance? Accessibility? These aren't afterthoughts — they're part of the blueprint. I thrive on solving real UI challenges, shipping fast, and collaborating with people who care about details as much as I do. I don't just build interfaces. I build solutions that work — beautifully and intuitively.",
+    imageUrl: "/images/maithya.jpg",
+    imageAlt: "Bonface Maithya",
+    buttonLabel: "Download CV",
+    buttonUrl: "/documents/Bonface-Maithya-CV.pdf"
+}
+
+export const experience = [
+    {
+        title: "Remote - Nairobi, Kenya",
+        subtitle: "Freelance Developer",
+        period: "November 2024 - Present",
+        description: "As a Freelance Developer, I specialize in building fast, scalable, and visually engaging web applications, leveraging Next.js, React.js, and Tailwind CSS for full-stack delivery. I manage projects end-to-end, from collaborating with clients on unique UI/component design to delivering polished, functional websites. My commitment is to implement clean, maintainable, performance-optimized code, with all development work professionally documented in GitHub repositories.",
+    },
+];
+
+export const education = [
+    {
+        title: "Jomo Kenyatta University of Agriculture and Technology",
+        subtitle: "BSc. Information Technology",
+        period: "January 2025 - Present",
+    },
+
+    {
+        title: "Power Learn Project Africa",
+        subtitle: "Software Engineering",
+        period: "July 2025 - November 2025",
+    },
+
+    {
+        title: "Jomo Kenyatta University of Agriculture and Technology",
+        subtitle: "Diploma in Information Technology",
+        period: "September 2021 - December 2024",
+    },
+];
+
+
+export const certificationsLeft = [
+    {
+        title: "Cisco DevNet Associate",
+        subtitle: "Cisco Networking Academy",
+        period: "29 April 2025",
+    },
+
+    {
+        title: "Networking Essentials",
+        subtitle: "Cisco Networking Academy",
+        period: "03 August 2023",
+    },
+];
+
+export const certificationsRight = [
+    {
+        title: "Software Testing and Automation Internship",
+        subtitle: "Edureka (Online)",
+        period: "April 2024",
+    },
+];
+
+export const skills = [
+    "React.js",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "TypeScript",
+    "JavaScript",
+    "UI/UX Design",
+    "Tailwind CSS",
+    "MongoDB",
+    "PostgreSQL",
+    "Git",
+    "CI/CD",
+    "RESTful API",
+    "System Integration",
+    "IT Infrastructure Management",
+    "IT Support",
+]
+
+export const logos = [
+    {
+        src: "postgresql.svg",
+        alt: "postgresql Logo",
+    },
+    {
+        src: "sentry.svg",
+        alt: "Sentry Logo",
+    },
+    {
+        src: "google-cloud.svg",
+        alt: "Google Cloud Logo",
+    },
+    {
+        src: "vercel.svg",
+        alt: "Vercel Logo",
+    },
+
+    {
+        src: "cPanel.svg",
+        alt: "cpanel Logo",
+    },
+    {
+        src: "clerk.svg",
+        alt: "Clerk Logo",
+    },
+
+    {
+        src: "paper.svg",
+        alt: "Paper Logo",
+    },
+    {
+        src: "git.svg",
+        alt: "Git Logo",
+    },
+    {
+        src: "strapi.svg",
+        alt: "Strapi Logo",
+    },
+    {
+        src: "notion.svg",
+        alt: "Notion Logo",
+    },
+    {
+        src: "firebase.svg",
+        alt: "Firebase Logo",
+    },
+    {
+        src: "aws.svg",
+        alt: "aws Logo",
+    },
+];

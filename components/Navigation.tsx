@@ -12,10 +12,10 @@ export default function Navigation() {
 
     return (
         <header className="sticky top-0 z-50 w-full">
-            <nav className="nav-bar bg-brand">
+            <nav className="nav-bar font-sans bg-brand">
                 <Button
                     asChild
-                    className="tracking-[0.3em] h-full rounded-none bg-transparent hover:bg-white/5 border-r border-white/10 px-6 py-5 text-white">
+                    className="tracking-widest h-full rounded-none bg-transparent hover:bg-white/5 border-r border-white/10 px-6 py-5 text-white">
                     <Link href="/">
                         BMAITHYA
                     </Link>
@@ -29,9 +29,9 @@ export default function Navigation() {
                             key={item.href}
                             href={item.href}
                             className={cn(
-                                "hidden md:flex h-full items-center justify-center border-r border-white/30 py-5 text-xs font-medium tracking-[0.3em] transition-colors last:border-r-0",
+                                "hidden md:flex h-full items-center justify-center border-r border-white/30 py-5 text-xs font-medium tracking-widest transition-colors duration-300 last:border-r-0",
                                 isActive
-                                    ? "bg-white text-primary"
+                                    ? "bg-white font-bold text-brand"
                                     : "text-white/80 hover:bg-white/5"
                             )}
                         >
