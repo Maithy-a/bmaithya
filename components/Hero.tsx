@@ -1,16 +1,16 @@
-import { socalItems } from "@/constants";
+import { socialItems } from "@/constants";
 import HeroSocials from "./HeroSocials";
 
 interface HeroProps {
-    name?: string;
-    role?: string;
-    description?: string;
+    name: string;
+    role: string;
+    intro: string;
 }
 
 export default function Hero({
     name,
     role,
-    description,
+    intro,
 }: HeroProps) {
     return (
         <section className="container-main relative flex flex-col justify-center min-h-[calc(100vh-4rem)] space-y-4">
@@ -23,13 +23,13 @@ export default function Hero({
                     {role}
                 </h2>
 
-                <p className="max-w-4xl font-mono tracking-wider text-gray-300 text-lg">
-                    {description}
+                <p className="max-w-4xl font-mono tracking-wider leading-relaxed text-gray-300 text-lg">
+                    {intro}
                 </p>
             </article>
 
-            <div className="mt-8 w-full md:w-auto md:absolute md:right-12 md:bottom-24 md:mt-0 z-10">
-                <HeroSocials socials={socalItems}/>
+            <div className="w-full py-8 lg:py-0 lg:w-auto lg:absolute lg:right-10 lg:bottom-24 z-10">
+                <HeroSocials socials={socialItems} />
             </div>
         </section>
     );

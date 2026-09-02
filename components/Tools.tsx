@@ -19,7 +19,7 @@ export default function Tools() {
                                 <Image
                                     alt={logo.alt}
                                     src={`${process.env.NEXT_BASE_LOGO_URL}${logo.src}`}
-                                    className="pointer-events-none block h-6 select-none"
+                                    className="pointer-events-none block h-7 select-none"
                                     sizes="(max-width: 768px) 50vw, (max-width: 1200px) 25vw, 20vw"
                                     width={500}
                                     height={500}

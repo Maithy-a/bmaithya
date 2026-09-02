@@ -1,11 +1,11 @@
 export const navItems = [
-    { title: "Home", href: "/" },
-    { title: "About", href: "/about" },
-    { title: "Projects", href: "/projects" },
-    { title: "Contact", href: "/contact" },
+    {title: "Home", href: "/"},
+    {title: "About", href: "/about"},
+    {title: "Projects", href: "/projects"},
+    {title: "Contact", href: "/contact"},
 ]
 
-export const socalItems = [
+export const socialItems = [
     {
         label: "GitHub",
         href: "https://github.com/maithy-a",
@@ -27,7 +27,7 @@ export const socalItems = [
 export const heroContent = {
     name: "Bonface Maithya",
     role: "Fullstack Engineer",
-    description: "Hi! I'm Bonface, a fullstack software engineer specializing in modern Web Development with a growing focus on Crafting seamless interfaces and intuitive user experiences that not only look beautiful but also feel effortless to navigate,  blending creativity and technical precision at the intersection of design and code"
+    intro: "Hi! I'm Bonface, a fullstack software engineer specializing in modern Web Development with a growing focus on Crafting seamless interfaces and intuitive user experiences that not only look beautiful but also feel effortless to navigate,  blending creativity and technical precision at the intersection of design and code"
 }
 
 export const aboutContent = {
@@ -67,7 +67,6 @@ export const education = [
         period: "September 2021 - December 2024",
     },
 ];
-
 
 export const certificationsLeft = [
     {
@@ -161,4 +160,36 @@ export const logos = [
         src: "aws.svg",
         alt: "aws Logo",
     },
+];
+
+export const selectedProjects = [
+    {
+        id: 1,
+        projectTitle: "Rogue Gym Rongai",
+        projectType: "Web Application",
+        description:
+            "A gym management system built with Next.js and TypeScript.",
+        projectUrl: "/",
+        imageUrl: "/images/projects/rogue-gym.png",
+        imageAlt: "Rogue Gym Rongai dashboard",
+    },
+    {
+        id: 2,
+        projectTitle: "SP Lartey Consulting",
+        projectType: "Web Application",
+        description:
+            "Consulting website made with Next.js, TypeScript and integrated mailing functionality.",
+        projectUrl: "/",
+        imageUrl: "/images/projects/splartey.png",
+        imageAlt: "SP Lartey Consulting website",
+    },
+    {
+        id:3,
+        projectTitle: "Mentra AI",
+        projectType: "Web Application",
+        description:"Metra AI is a AI companion build to make learning seamless and tailored to match you where you are at.",
+        projectUrl:"/",
+        imageUrl:"/images/projects/mentra.png",
+        imageAlt: "Mentra AI Companion",
+    }
 ];
