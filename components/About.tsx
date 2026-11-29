@@ -1,7 +1,8 @@
 "use client"
+
 import Image from "next/image";
 import Link from "next/link";
-import { Download } from "lucide-react";
+import {Download} from "lucide-react";
 
 interface AboutProps {
     title: string;
@@ -13,8 +14,7 @@ interface AboutProps {
     buttonUrl: string;
 }
 
-
-export default function About({ title, heading, article, imageUrl, imageAlt, buttonLabel, buttonUrl }: AboutProps) {
+export default function About({title, heading, article, imageUrl, imageAlt, buttonLabel, buttonUrl}: AboutProps) {
     return (
         <section id="about" className="min-h-screen container-main flex items-center">
             <div className="container-inner">
@@ -24,11 +24,10 @@ export default function About({ title, heading, article, imageUrl, imageAlt, but
                             src={imageUrl}
                             alt={imageAlt}
                             fill
-                            className="object-cover grayscale hover:grayscale-0 transition-all duration-500 ease-in-out scale-102 hover:scale-105"
+                            className="object-cover transition-all duration-500 ease-in-out scale-102 hover:scale-105"
                             sizes="(max-w-768px) 100vw, 33vw"
                             priority
                         />
-                        <div className="absolute inset-0 border-2 border-brand-accent/20 m-3 pointer-events-none group-hover:border-brand-accent/50 transition-colors duration-300" />
                     </div>
                 </div>
 
@@ -40,7 +39,7 @@ export default function About({ title, heading, article, imageUrl, imageAlt, but
                         </h3>
                     </div>
 
-                    <p className="space-y-4 font-mono tracking-wider text-white text-base md:text-lg leading-relaxed word-break">
+                    <p className="space-y-4 font-sans tracking-wider text-white text-base md:text-lg leading-relaxed word-break">
                         {article}
                     </p>
 
@@ -50,7 +49,7 @@ export default function About({ title, heading, article, imageUrl, imageAlt, but
                             download="Bonface_Maithya_CV.pdf"
                             className="inline-flex items-center w-full gap-4 justify-center px-9 py-4 rounded-none font-mono text-sm uppercase tracking-wider text-brand font-semibold bg-white hover:bg-gray-300 transition-all duration-300 transform hover:-translate-y-px"
                         >
-                            <Download size={20} />
+                            <Download size={20}/>
                             {buttonLabel}
                         </Link>
                     </div>
