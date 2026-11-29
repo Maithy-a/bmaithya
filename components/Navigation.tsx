@@ -1,11 +1,11 @@
 "use client"
 
 import Link from "next/link"
-import { usePathname } from "next/navigation"
-import { cn } from "@/lib/utils"
-import { navItems } from "@/constants"
-import { Button } from "./ui/button"
-import { MobileNav } from "./MobileNav"
+import {usePathname} from "next/navigation"
+import {cn} from "@/lib/utils"
+import {navItems} from "@/constants"
+import {Button} from "./ui/button"
+import {MobileNav} from "./MobileNav"
 
 export default function Navigation() {
     const pathname = usePathname()
@@ -40,7 +40,7 @@ export default function Navigation() {
                     )
                 })}
 
-                <MobileNav />
+                <MobileNav/>
             </nav>
         </header>
     )
